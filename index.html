@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paramount Tutorial Classes - CBSE Official Portal</title>
+    <style>
+        /* --- PREMIUM & CLEAN APP-STYLE DESIGN --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a; 
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+
+        /* Top Header Board */
+        .contact-bar {
+            background: #1e293b;
+            padding: 12px 20px;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #334155;
+        }
+
+        .contact-bar a {
+            color: #fbbf24; 
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Hero / Identity Section */
+        header {
+            background: radial-gradient(circle at top, #1e3a8a 0%, #0f172a 100%);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 15px;
+        }
+
+        /* CBSE Special Badge */
+        .cbse-badge {
+            background: #ef4444;
+            color: #ffffff;
+            padding: 6px 16px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            border-radius: 30px;
+            display: inline-block;
+            letter-spacing: 0.5px;
+            box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+            border: 1px solid #f87171;
+        }
+
+        /* Main Wrapper */
+        .main-container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Block Sections */
+        .section-block {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 40px 30px;
+            border-radius: 16px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        h2::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 5px;
+            height: 25px;
+            background: #fbbf24; 
+            border-radius: 4px;
+        }
+
+        /* Faculty Layout */
+        .faculty-flex {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .faculty-profile {
+            background: #0f172a;
+            border: 1px solid #334155;
+            padding: 30px;
+            border-radius: 12px;
+            transition: border-color 0.3s;
+        }
+
+        .faculty-profile:hover {
+            border-color: #fbbf24;
+        }
+
+        .name-title {
+            font-size: 1.5rem;
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .exp-tag {
+            color: #fbbf24;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .sub-list {
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        .sub-list strong {
+            color: #f8fafc;
+        }
+
+        /* Form Styling */
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #94a3b8;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .input-group input, .input-group select {
+            width: 100%;
+            padding: 14px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #ffffff;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .input-group input:focus, .input-group select:focus {
+            outline: none;
+            border-color: #fbbf24;
+        }
+
+        /* Notice / Note Styling */
+        .notice-text {
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 4px solid #ef4444;
+            padding: 12px;
+            color: #fca5a5;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Action Button */
+        .btn-prime {
+            background: #fbbf24;
+            color: #0f172a;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+            box-shadow: 0 4px 12px rgba(251, 191, 36, 0.2);
+        }
+
+        .btn-prime:hover {
+            background: #f59e0b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CONTACT & LOCATION BAR -->
+    <div class="contact-bar">
+        <span>📍 स्थान: अरेराज, जोगिया रोड, राजहंस एकेडमी</span>
+        <span>📞 संपर्क सूत्र: <a href="tel:+918051916494">+91 80519 16494</a></span>
+    </div>
+
+    <!-- MAIN HERO HEADER -->
+    <header>
+        <h1>Paramount Tutorial Classes</h1>
+        <p>उच्च स्तरीय शिक्षा और विषय विशेषज्ञों द्वारा सही मार्गदर्शन का एकमात्र केंद्र।</p>
+        <span class="cbse-badge">🎯 Only for CBSE Board Students</span>
+    </header>
+
+    <div class="main-container">
+
+        <!-- FACULTY SECTION -->
+        <section class="section-block">
+            <h2>हमारे संकाय और विशेषज्ञ (Our Faculty)</h2>
+            <div class="faculty-flex">
+                
+                <!-- CHANDAN SIR -->
+                <div class="faculty-profile">
+                    <div class="name-title">चंदन सर (Chandan Sir)</div>
+                    <span class="exp-tag">13 वर्ष का शिक्षण अनुभव</span>
+                    <div class="sub-list">
+                        <p style="margin-bottom: 8px;"><strong>मुख्य विषय:</strong> English & Mathematics (CBSE)</p>
+                        <p>• कक्षा 5वीं से 10वीं तक के लिए इंग्लिश स्पेशल क्लासेस।</p>
+                        <p>• कक्षा 5वीं से 8वीं तक के लिए मैथमेटिक्स का बेसिक से एडवांस level अध्यापन।</p>
+                    </div>
+                </div>
+
+                <!-- SHYAMU SIR -->
+                <div class="faculty-profile">
+                    <div class="name-title">श्यामू सर (Shyamu Sir)</div>
+                    <span class="exp-tag">12 वर्ष का शिक्षण अनुभव</span>
+                    <div class="sub-list">
+                        <p style="margin-bottom: 8px;"><strong>मुख्य विषय:</strong> Science (CBSE)</p>
+                        <p>• कक्षा 8वीं से 10वीं तक के छात्रों के लिए कम्प्लीट साइंस (Physics, Chemistry, Biology)।</p>
+                        <p>• बोर्ड परीक्षा के लिए विशेष तैयारी और प्रैक्टिकल कॉन्सेप्ट्स पर फोकस।</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PREMIUM SEAT RESERVATION FORM -->
+        <section class="section-block">
+            <h2>सीट आरक्षण फॉर्म (Seat Reservation)</h2>
+            
+            <div class="notice-text">
+                ⚠️ <strong>नोट:</strong> यह संस्थान विशेष रूप से केवल सीबीएसई (CBSE) स्कूल के छात्रों को ही प्रवेश प्रदान करता है।
+            </div>
+
+            <p style="color: #94a3b8; margin-bottom: 25px; font-size: 0.95rem;">सीमित सीटों के कारण प्रवेश पहले आओ, पहले पाओ के आधार पर दिया जाएगा। फॉर्म भरते ही आपका विवरण सीधे चंदन सर के पास व्हाट्सएप पर भेज दिया जाएगा।</p>
+            
+            <form id="reserveForm">
+                <div class="input-group">
+                    <label for="name">छात्र/छात्रा का नाम (Student Name)</label>
+                    <input type="text" id="name" required placeholder="पूरा नाम दर्ज करें">
+                </div>
+
+                <div class="input-group">
+                    <label for="classSelect">कक्षा (Select Class - CBSE Only)</label>
+                    <select id="classSelect" required>
+                        <option value="">कक्षा का चयन करें...</option>
+                        <option value="Class 5">Class 5</option>
+                        <option value="Class 6">Class 6</option>
+                        <option value="Class 7">Class 7</option>
+                        <option value="Class 8">Class 8</option>
+                        <option value="Class 9">Class 9</option>
+                        <option value="Class 10">Class 10</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="mobile">अभिभावक/छात्र का मोबाइल नंबर (Mobile Number)</label>
+                    <input type="tel" id="mobile" required placeholder="10 अंकों का फोन नंबर दर्ज करें" pattern="[0-9]{10}">
+                </div>
+
+                <button type="submit" class="btn-prime">सीट सुरक्षित करें (WhatsApp पर भेजें)</button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Paramount Tutorial Classes. All Rights Reserved. | CBSE Curriculum Specialized</p>
+    </footer>
+
+    <!-- INTERACTION & WHATSAPP REDIRECTION LOGIC -->
+    <script>
+        document.getElementById('reserveForm').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            
+            const studentName = document.getElementById('name').value;
+            const studentClass = document.getElementById('classSelect').value;
+            const studentMobile = document.getElementById('mobile').value;
+            
+            const chandanSirNumber = "918051916494"; 
+            
+            // मैसेज में नया नाम Paramount Tutorial Classes अपडेट कर दिया गया है
+            const textMessage = `नमस्कार चंदन सर,\n\n*Paramount Tutorial Classes (CBSE)* की वेबसाइट से एक नया एडमिशन अनुरोध आया है:\n\n• *छात्र का नाम:* ${studentName}\n• *कक्षा (CBSE):* ${studentClass}\n• *मोबाइल नंबर:* ${studentMobile}\n\nकृपया सीट सुरक्षित करने की प्रक्रिया आगे बढ़ाएं। धन्यवाद!`;
+            
+            const encodedMessage = encodeURIComponent(textMessage);
+            const whatsappUrl = `https://wa.me/${chandanSirNumber}?text=${encodedMessage}`;
+            
+            window.location.href = whatsappUrl;
+        });
+    </script>
+
+</body>
+</html>
